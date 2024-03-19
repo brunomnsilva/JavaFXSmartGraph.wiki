@@ -12,9 +12,11 @@ Welcome to the JavaFXSmartGraph wiki!
 
   - The radius of the shape (enclosing circle) used to represent a vertex can be set/changed at runtime through a `SmartRadiusProvider` or `SmartRadiusSource` annotation.
 
-  - When dragging nodes, they will be kept within the panel's bounds.
+  - Updated shapes and radii are only reflected in the visualization after calling `SmartGraphPanel.update()` or `SmartGraphPanel.updateAndWait()`.
 
-  - The look of curved edges has been improved. 
+  - Improvements: 
+    - When dragging nodes, they will be kept within the panel's bounds.
+    - The look of curved edges has been improved.
 
 - (1.1.0) Automatic layout is now performed through an instantiated *strategy*. There are two available (but the pattern allows for the user to devise others):
   
