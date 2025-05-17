@@ -4,6 +4,8 @@ Welcome to the JavaFXSmartGraph wiki!
 
 ## Change list
 
+- (2.0.0) 🎉 Minor fixes and stable version release.
+
 - (2.0.0-rc2) Several minor improvements, including: 
   
   - Example on how to use a background image for a vertex, see issue \#34.
