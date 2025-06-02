@@ -1,5 +1,3 @@
-# Contributing
-
 Contributions to JavaFXSmartGraph are welcome! Whether it's bug reports, feature requests, documentation improvements, or code contributions, your help is appreciated.
 
 ## Reporting Issues
