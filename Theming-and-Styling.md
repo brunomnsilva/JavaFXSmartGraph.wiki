@@ -47,12 +47,7 @@ Bellow is a sample style that produces a glowing effect on the graph and demonst
 }
 
 .edge-label {
-    -fx-font: normal 5pt "sans-serif";
-    /*-fx-fill: white;
-    -fx-background-color: red;
-    -fx-background-radius: 0;
-    -fx-border-color: black;
-    -fx-padding: 2px;*/
+    -fx-font: normal 5pt "sans-serif";   
     -fx-effect: dropshadow(gaussian, #00ffff, 10, 0.6, 0, 0);
 }
 
