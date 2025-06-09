@@ -2,7 +2,11 @@ The JavaFXSmartGraph repository includes a demonstration module that showcases v
 
 ## Examples
 
-*   **Location:** `com.brunomnsilva.smartgraph.Main` and `com.brunomnsilva.smartgraph.example.ExampleMain`.
+*   **Location:** `com.brunomnsilva.smartgraph.examples`.
+    - `cities.Main` - Representation of city populations and distances;
+    - `digraph.Main` - The main example illustrated in README (a digraph with directed edges);
+    - `dynamic.Main` - Real-time visualization of model updates;
+    - `flowers.Main` - Another example on a simple graph.
 
 *   **Running the Examples:**
     1.  Clone the repository: `git clone https://github.com/brunomnsilva/JavaFXSmartGraph.git`
@@ -12,7 +16,7 @@ The JavaFXSmartGraph repository includes a demonstration module that showcases v
 
 ## Key Features Demonstrated
 
-The demo application typically illustrates:
+The demo applications typically illustrates:
 
 *   Creation of graphs and digraphs.
 *   Different vertex placement strategies (e.g., circular, random).
