@@ -21,6 +21,7 @@
 *   [[Getting Started]]
 *   [[Core Concepts]]
 *   [[Features and Advanced Usage]]
+*   [[Automatic Layout]]
 *   [[Theming and Styling]]
 *   [[Examples]]
 *   [[API Reference]]
